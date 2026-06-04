@@ -1,0 +1,74 @@
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+    background-size: 400% 400%;
+    animation: gradientShift 15s ease infinite;
+}
+
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 25px 45px rgba(0, 0, 0, 0.2);
+    width: 400px;
+    transition: transform 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+
+.container:hover {
+    transform: perspective(1000px) rotateX(2deg) rotateY(2deg);
+}
+
+
+.input-group { display: flex; gap: 10px; margin-bottom: 20px; }
+input { 
+    flex-grow: 1; padding: 12px; border: none; border-radius: 10px; 
+    background: rgba(255,255,255,0.8); outline: none; 
+}
+
+button {
+    padding: 10px 15px; border: none; border-radius: 8px; 
+    cursor: pointer; font-weight: bold; transition: 0.3s;
+}
+
+#btn { background: #23d5ab; color: white; }
+#edit { background: #f39c12; color: white; }
+button:hover { transform: scale(1.05); filter: brightness(1.1); }
+
+
+#topdiv > div {
+    display: flex;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.4);
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    border-left: 5px solid #23a6d5;
+    transition: 0.3s;
+}
+
+#topdiv > div span {
+    flex-grow: 1;
+    margin-right: 10px;
+    font-weight: 500;
+}
+
+.btn-group { display: flex; gap: 5px; }
+
+.del-btn { background: #e74c3c; color: white; }
+.edit-btn { background: #f39c12; color: white; }
